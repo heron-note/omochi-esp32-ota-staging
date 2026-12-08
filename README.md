@@ -4,7 +4,7 @@ Public static host for **signed OTA test artifacts only**. The source repository
 
 ## Current OTA test candidate
 
-- Firmware: `1000.0.3` (`ai-fortune-ideaspark`, classic ESP32 Rev 1.1+, 16 MB Flash)
+- Firmware: `1.0.3` (`ai-fortune-ideaspark`, classic ESP32 Rev 1.1+, 16 MB Flash)
 - Intended starting firmware: USB-installed `1000.0.2`
 - Manifest: [manifest.json](https://heron-note.github.io/omochi-esp32-ota-staging/manifest.json)
 - Image: [muse-gadget.bin](https://heron-note.github.io/omochi-esp32-ota-staging/muse-gadget.bin)
